@@ -1,0 +1,11 @@
+{
+  "name": "دكتورة رضوه بخيت",
+  "description": "An interactive web application exploring Affective Computing. Includes an educational library, real-time text/voice/face emotion analysis via Gemini, and an empathetic AI chatbot.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
